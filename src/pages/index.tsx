@@ -13,16 +13,38 @@ function HomepageHeader() {
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
+        <p className={styles.eyebrow}>Modern Software Development Blog</p>
         <Heading as="h1" className="hero__title">
           {siteConfig.title}
         </Heading>
-        <p className="hero__subtitle">{siteConfig.tagline}</p>
-        <div className={styles.buttons}>
+        <p className={clsx('hero__subtitle', styles.subtitle)}>
+          {siteConfig.tagline}
+        </p>
+        <p className={styles.summary}>
+          Practical tutorials, clean code practices, performance optimization,
+          and real-world full-stack engineering insights for developers who care
+          about shipping scalable systems.
+        </p>
+        <div className={styles.actions}>
           <Link
             className="button button--secondary button--lg"
-            to="/docs/intro">
-            Docusaurus Tutorial - 5min ⏱️
+            to="/blog">
+            Read Latest Articles
           </Link>
+          <Link
+            className="button button--outline button--lg"
+            to="/docs/intro">
+            Explore Engineering Guides
+          </Link>
+        </div>
+        <div className={styles.topics}>
+          <span>React</span>
+          <span>Next.js</span>
+          <span>TypeScript</span>
+          <span>Django</span>
+          <span>System Design</span>
+          <span>DevOps</span>
+          <span>Linux</span>
         </div>
       </div>
     </header>
@@ -33,8 +55,8 @@ export default function Home(): ReactNode {
   const {siteConfig} = useDocusaurusContext();
   return (
     <Layout
-      title={`Hello from ${siteConfig.title}`}
-      description="Description will go into a meta tag in <head />">
+      title="Modern software engineering tutorials and insights"
+      description="DevFlow shares practical tutorials and engineering insights on React, Next.js, TypeScript, Django, DevOps, Linux, and scalable architecture.">
       <HomepageHeader />
       <main>
         <HomepageFeatures />

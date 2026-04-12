@@ -1,19 +1,34 @@
-facebook:
-  label: Facebook
-  permalink: /facebook
-  description: Facebook tag description
+react:
+  label: React
+  permalink: /react
+  description: React patterns, architecture, and performance.
 
-hello:
-  label: Hello
-  permalink: /hello
-  description: Hello tag description
+nextjs:
+  label: Next.js
+  permalink: /nextjs
+  description: Next.js rendering, routing, and production workflows.
 
-docusaurus:
-  label: Docusaurus
-  permalink: /docusaurus
-  description: Docusaurus tag description
+typescript:
+  label: TypeScript
+  permalink: /typescript
+  description: Type-safe application design and developer experience.
 
-hola:
-  label: Hola
-  permalink: /hola
-  description: Hola tag description
+django:
+  label: Django
+  permalink: /django
+  description: Django architecture, APIs, and backend engineering.
+
+system-design:
+  label: System Design
+  permalink: /system-design
+  description: Scalable architecture, tradeoffs, and service design.
+
+devops:
+  label: DevOps
+  permalink: /devops
+  description: CI/CD, deployment, observability, and operations.
+
+linux:
+  label: Linux
+  permalink: /linux
+  description: Linux tooling, shell workflows, and server operations.

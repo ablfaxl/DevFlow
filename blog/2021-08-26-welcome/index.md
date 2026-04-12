@@ -1,29 +1,29 @@
 ---
-slug: welcome
-title: Welcome
-authors: [slorber, yangshun]
-tags: [facebook, hello, docusaurus]
+slug: welcome-to-devflow
+title: Welcome to DevFlow
+authors: [devflow]
+tags: [react, typescript, system-design]
 ---
 
-[Docusaurus blogging features](https://docusaurus.io/docs/blog) are powered by the [blog plugin](https://docusaurus.io/docs/api/plugins/@docusaurus/plugin-content-blog).
+DevFlow is where modern frontend, backend, and infrastructure topics meet.
 
-Here are a few tips you might find useful.
+This site is built for developers who want practical explanations instead of
+shallow trend summaries.
 
 <!-- truncate -->
 
-Simply add Markdown files (or folders) to the `blog` directory.
+You can expect articles about:
 
-Regular blog authors can be added to `authors.yml`.
+- React, Next.js, and TypeScript architecture
+- Django and full-stack backend implementation
+- System design decisions and scalability tradeoffs
+- DevOps, Linux, and developer workflow improvements
 
-The blog post date can be extracted from filenames, such as:
+The focus is on clean code, performance, and engineering choices that still
+make sense when the project grows.
 
-- `2019-05-30-welcome.md`
-- `2019-05-30-welcome/index.md`
-
-A blog post folder can be convenient to co-locate blog post images:
+This post folder can also keep article-specific media close to the content:
 
 ![Docusaurus Plushie](./docusaurus-plushie-banner.jpeg)
 
-The blog supports tags as well!
-
-**And if you don't want a blog**: just delete this directory, and use `blog: false` in your Docusaurus config.
+More tutorials and deep dives will land here as the publication grows.

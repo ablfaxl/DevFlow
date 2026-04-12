@@ -5,8 +5,9 @@ import type * as Preset from "@docusaurus/preset-classic";
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
-  title: "مستندات",
-  tagline: "Dinosaurs are cool",
+  title: "DevFlow",
+  tagline:
+    "Practical engineering tutorials on React, Next.js, TypeScript, Django, DevOps, Linux, and scalable architecture.",
   favicon: "img/favicon.ico",
 
   // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
@@ -15,15 +16,15 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: "https://your-docusaurus-site.example.com",
+  url: "https://devflow.blog",
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: "/",
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: "facebook", // Usually your GitHub org/user name.
-  projectName: "docusaurus", // Usually your repo name.
+  organizationName: "devflow", // Usually your GitHub org/user name.
+  projectName: "devflow", // Usually your repo name.
 
   onBrokenLinks: "throw",
 
@@ -41,10 +42,7 @@ const config: Config = {
       {
         docs: {
           sidebarPath: "./sidebars.ts",
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/",
+          editUrl: "https://github.com/devflow/devflow/tree/main/",
         },
         blog: {
           showReadingTime: true,
@@ -52,10 +50,7 @@ const config: Config = {
             type: ["rss", "atom"],
             xslt: true,
           },
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/",
+          editUrl: "https://github.com/devflow/devflow/tree/main/",
           // Useful options to enforce blogging best practices
           onInlineTags: "warn",
           onInlineAuthors: "warn",
@@ -69,27 +64,39 @@ const config: Config = {
   ],
 
   themeConfig: {
-    // Replace with your project's social card
     image: "img/docusaurus-social-card.jpg",
     colorMode: {
       respectPrefersColorScheme: true,
     },
+    metadata: [
+      {
+        name: "description",
+        content:
+          "DevFlow is a modern software development blog covering React, Next.js, TypeScript, Django, system design, DevOps, Linux, and scalable architecture.",
+      },
+      {
+        name: "keywords",
+        content:
+          "React, Next.js, TypeScript, Django, system design, DevOps, Linux, scalable architecture, software engineering, full-stack development",
+      },
+    ],
     navbar: {
-      title: "Dev Flow",
+      title: "DevFlow",
       logo: {
-        alt: "My Site Logo",
+        alt: "DevFlow logo",
         src: "img/logo.svg",
       },
       items: [
+        { to: "/technologies", label: "Technologies", position: "left" },
         {
           type: "docSidebar",
           sidebarId: "tutorialSidebar",
           position: "left",
-          label: "Tutorial",
+          label: "Guides",
         },
-        { to: "/blog", label: "Blog", position: "left" },
+        { to: "/blog", label: "Articles", position: "left" },
         {
-          href: "https://github.com/facebook/docusaurus",
+          href: "https://github.com/devflow/devflow",
           label: "GitHub",
           position: "right",
         },
@@ -99,28 +106,32 @@ const config: Config = {
       style: "dark",
       links: [
         {
-          title: "Docs",
+          title: "Explore",
           items: [
             {
-              label: "Tutorial",
+              label: "Guides",
               to: "/docs/intro",
+            },
+            {
+              label: "Latest Articles",
+              to: "/blog",
             },
           ],
         },
         {
-          title: "Community",
+          title: "Topics",
           items: [
             {
-              label: "Stack Overflow",
-              href: "https://stackoverflow.com/questions/tagged/docusaurus",
+              label: "Frontend Engineering",
+              to: "/technologies/react",
             },
             {
-              label: "Discord",
-              href: "https://discordapp.com/invite/docusaurus",
+              label: "Backend & Django",
+              to: "/technologies/django",
             },
             {
-              label: "X",
-              href: "https://x.com/docusaurus",
+              label: "DevOps & Linux",
+              to: "/technologies/devops",
             },
           ],
         },
@@ -133,12 +144,12 @@ const config: Config = {
             },
             {
               label: "GitHub",
-              href: "https://github.com/facebook/docusaurus",
+              href: "https://github.com/devflow/devflow",
             },
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+      copyright: `Copyright © ${new Date().getFullYear()} DevFlow. Built with Docusaurus.`,
     },
     prism: {
       theme: prismThemes.github,

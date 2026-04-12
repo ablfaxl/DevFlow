@@ -11,32 +11,35 @@ type FeatureItem = {
 
 const FeatureList: FeatureItem[] = [
   {
-    title: 'Easy to Use',
+    title: 'Full-Stack Topics That Connect',
     Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
     description: (
       <>
-        Docusaurus was designed from the ground up to be easily installed and
-        used to get your website up and running quickly.
+        From React and Next.js on the frontend to Django, APIs, and system
+        design on the backend, DevFlow focuses on how the pieces fit together
+        in production systems.
       </>
     ),
   },
   {
-    title: 'Focus on What Matters',
+    title: 'Practical Over Theoretical',
     Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
     description: (
       <>
-        Docusaurus lets you focus on your docs, and we&apos;ll do the chores. Go
-        ahead and move your docs into the <code>docs</code> directory.
+        Every article is written for developers who want implementation detail:
+        performance tuning, maintainable architecture, debugging strategies,
+        and code you can adapt to real projects.
       </>
     ),
   },
   {
-    title: 'Powered by React',
+    title: 'Built For Scalable Engineering',
     Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
     description: (
       <>
-        Extend or customize your website layout by reusing React. Docusaurus can
-        be extended while reusing the same header and footer.
+        DevOps, Linux workflows, observability, deployment, and clean code
+        practices are treated as first-class parts of modern software delivery,
+        not afterthoughts.
       </>
     ),
   },
@@ -60,6 +63,13 @@ export default function HomepageFeatures(): ReactNode {
   return (
     <section className={styles.features}>
       <div className="container">
+        <div className={styles.heading}>
+          <Heading as="h2">What You&apos;ll Find On DevFlow</Heading>
+          <p>
+            A developer-focused publication for engineers who want sharper code,
+            faster systems, and better architectural decisions.
+          </p>
+        </div>
         <div className="row">
           {FeatureList.map((props, idx) => (
             <Feature key={idx} {...props} />

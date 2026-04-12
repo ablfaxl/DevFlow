@@ -1,0 +1,114 @@
+.page {
+  background:
+    radial-gradient(circle at top left, rgba(45, 212, 191, 0.14), transparent 20%),
+    radial-gradient(circle at top right, rgba(56, 189, 248, 0.18), transparent 22%),
+    linear-gradient(180deg, #f8fafc, #eef5fb);
+  min-height: 100%;
+}
+
+.hero {
+  padding: 5rem 0 2rem;
+}
+
+.kicker {
+  margin-bottom: 1rem;
+  color: var(--ifm-color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.lead {
+  max-width: 740px;
+  font-size: 1.08rem;
+  line-height: 1.8;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.section {
+  padding: 1.5rem 0 4rem;
+}
+
+.grid {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  display: block;
+  padding: 1.6rem;
+  border-radius: 24px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(241, 245, 249, 0.84));
+  box-shadow: 0 20px 55px rgba(15, 23, 42, 0.08);
+  text-decoration: none !important;
+  color: inherit;
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease,
+    box-shadow 160ms ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(15, 118, 110, 0.3);
+  box-shadow: 0 28px 70px rgba(15, 23, 42, 0.12);
+}
+
+.badge {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.38rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(15, 118, 110, 0.08);
+  color: var(--ifm-color-primary-darkest);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.card p {
+  margin-bottom: 1.1rem;
+  color: var(--ifm-color-emphasis-700);
+  line-height: 1.75;
+}
+
+.card strong {
+  font-size: 0.95rem;
+  color: var(--ifm-color-primary);
+}
+
+[data-theme='dark'] .page {
+  background:
+    radial-gradient(circle at top left, rgba(45, 212, 191, 0.16), transparent 20%),
+    radial-gradient(circle at top right, rgba(56, 189, 248, 0.2), transparent 22%),
+    linear-gradient(180deg, #020617, #0f172a);
+}
+
+[data-theme='dark'] .lead,
+[data-theme='dark'] .card p {
+  color: var(--ifm-color-emphasis-500);
+}
+
+[data-theme='dark'] .card {
+  border-color: rgba(148, 163, 184, 0.14);
+  background: rgba(15, 23, 42, 0.78);
+  box-shadow: none;
+}
+
+[data-theme='dark'] .badge {
+  background: rgba(45, 212, 191, 0.12);
+  color: #99f6e4;
+}
+
+@media screen and (max-width: 996px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
