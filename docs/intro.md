@@ -2,46 +2,48 @@
 sidebar_position: 1
 ---
 
-# Tutorial Intro
+# DevFlow Intro
 
-Let's discover **Docusaurus in less than 5 minutes**.
+DevFlow is a modern software development publication focused on practical,
+production-minded engineering.
 
-## Getting Started
+## What DevFlow Covers
 
-Get started by **creating a new site**.
+- React and Next.js patterns for fast, maintainable frontend systems
+- TypeScript workflows that improve confidence without slowing teams down
+- Django and backend architecture for real-world full-stack products
+- System design, DevOps, and Linux practices for scalable delivery
 
-Or **try Docusaurus immediately** with **[docusaurus.new](https://docusaurus.new)**.
+## Editorial Focus
 
-### What you'll need
+The goal is simple: publish tutorials and engineering notes that help
+developers move from "it works" to "it scales, stays maintainable, and is easy
+to reason about."
 
-- [Node.js](https://nodejs.org/en/download/) version 20.0 or above:
-  - When installing Node.js, you are recommended to check all checkboxes related to dependencies.
+That means DevFlow emphasizes:
 
-## Generate a new site
+- Clean code and readable architecture
+- Performance optimization with measurable tradeoffs
+- Practical deployment and infrastructure lessons
+- Insights grounded in real implementation details
 
-Generate a new Docusaurus site using the **classic template**.
+## Who It Is For
 
-The classic template will automatically be added to your project after you run the command:
+DevFlow is for developers who enjoy building across the stack and want useful,
+concise explanations they can apply immediately.
+
+## Start Reading
+
+- Browse the [blog](/blog) for articles and tutorials
+- Use the docs section for evergreen engineering guides
+- Extend the site with your own categories, author profiles, and long-form
+  deep dives
+
+## Local Development
 
 ```bash
-npm init docusaurus@latest my-website classic
-```
-
-You can type this command into Command Prompt, Powershell, Terminal, or any other integrated terminal of your code editor.
-
-The command also installs all necessary dependencies you need to run Docusaurus.
-
-## Start your site
-
-Run the development server:
-
-```bash
-cd my-website
+npm install
 npm run start
 ```
 
-The `cd` command changes the directory you're working with. In order to work with your newly created Docusaurus site, you'll need to navigate the terminal there.
-
-The `npm run start` command builds your website locally and serves it through a development server, ready for you to view at http://localhost:3000/.
-
-Open `docs/intro.md` (this page) and edit some lines: the site **reloads automatically** and displays your changes.
+The site will be available at `http://localhost:3000`.

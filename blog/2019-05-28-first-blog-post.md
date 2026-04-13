@@ -1,12 +1,21 @@
 ---
-slug: first-blog-post
-title: First Blog Post
-authors: [slorber, yangshun]
-tags: [hola, docusaurus]
+slug: engineering-principles-behind-devflow
+title: Engineering Principles Behind DevFlow
+authors: [devflow]
+tags: [typescript, devops, linux]
 ---
 
-Lorem ipsum dolor sit amet...
+DevFlow is built around a simple editorial principle: useful beats flashy.
 
 <!-- truncate -->
 
-...consectetur adipiscing elit. Pellentesque elementum dignissim ultricies. Fusce rhoncus ipsum tempor eros aliquam consequat. Lorem ipsum dolor sit amet
+Articles here are meant to help developers make better technical decisions,
+write cleaner code, and understand the operational side of software delivery.
+
+That means we care about:
+
+- clear abstractions over unnecessary cleverness
+- performance work with measurable outcomes
+- workflows that support teams as products become more complex
+
+Expect the content to stay grounded in practical implementation details.
