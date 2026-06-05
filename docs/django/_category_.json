@@ -1,0 +1,9 @@
+{
+  "label": "Django",
+  "position": 5,
+  "link": {
+    "type": "generated-index",
+    "title": "Django Documentation",
+    "description": "Python web framework — mirrors docs.djangoproject.com."
+  }
+}

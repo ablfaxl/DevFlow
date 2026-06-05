@@ -1,0 +1,8 @@
+{
+  "label": "Learn React",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Conceptual guides — mirrors react.dev/learn."
+  }
+}

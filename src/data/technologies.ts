@@ -1,3 +1,9 @@
+export type DocsSource = {
+  officialUrl: string;
+  apiReferenceUrl?: string;
+  githubUrl?: string;
+};
+
 export type TechnologyEntry = {
   slug: string;
   title: string;
@@ -7,6 +13,8 @@ export type TechnologyEntry = {
   coreTopics: string[];
   tools: string[];
   articleIdeas: string[];
+  docsPath: string;
+  docsSource: DocsSource;
 };
 
 export const technologyEntries: TechnologyEntry[] = [
@@ -31,6 +39,12 @@ export const technologyEntries: TechnologyEntry[] = [
       'Fixing slow React screens with targeted rendering analysis',
       'Choosing between local state, context, and server-state patterns',
     ],
+    docsPath: '/docs/react',
+    docsSource: {
+      officialUrl: 'https://react.dev',
+      apiReferenceUrl: 'https://react.dev/reference/react',
+      githubUrl: 'https://github.com/facebook/react',
+    },
   },
   {
     slug: 'nextjs',
@@ -53,6 +67,40 @@ export const technologyEntries: TechnologyEntry[] = [
       'Practical caching strategies for faster Next.js apps',
       'Structuring large Next.js repositories for long-term maintainability',
     ],
+    docsPath: '/docs/nextjs',
+    docsSource: {
+      officialUrl: 'https://nextjs.org/docs',
+      apiReferenceUrl: 'https://nextjs.org/docs/app/api-reference',
+      githubUrl: 'https://github.com/vercel/next.js',
+    },
+  },
+  {
+    slug: 'typescript',
+    title: 'TypeScript',
+    summary:
+      'Static typing for JavaScript — safer refactors, clearer contracts, and better tooling.',
+    description:
+      'TypeScript adds a type layer to JavaScript without sacrificing flexibility. It helps teams catch bugs early, document APIs through types, and scale codebases with confidence.',
+    whyItMatters:
+      'Strong TypeScript habits reduce runtime surprises, improve IDE support, and make cross-team collaboration smoother on large projects.',
+    coreTopics: [
+      'Type inference and narrowing',
+      'Interfaces, types, and generics',
+      'Utility types and mapped types',
+      'Integration with React, Node, and build tooling',
+    ],
+    tools: ['TypeScript 5', 'tsconfig', 'ESLint', 'Vitest', 'tsc'],
+    articleIdeas: [
+      'Designing type-safe API contracts between frontend and backend',
+      'Advanced generics patterns for reusable libraries',
+      'Migrating a JavaScript codebase to TypeScript incrementally',
+    ],
+    docsPath: '/docs/typescript',
+    docsSource: {
+      officialUrl: 'https://www.typescriptlang.org/docs',
+      apiReferenceUrl: 'https://www.typescriptlang.org/docs/handbook/intro.html',
+      githubUrl: 'https://github.com/microsoft/TypeScript',
+    },
   },
   {
     slug: 'django',
@@ -75,6 +123,12 @@ export const technologyEntries: TechnologyEntry[] = [
       'Finding and fixing slow Django ORM queries',
       'Using Django admin as a serious internal operations tool',
     ],
+    docsPath: '/docs/django',
+    docsSource: {
+      officialUrl: 'https://docs.djangoproject.com',
+      apiReferenceUrl: 'https://docs.djangoproject.com/en/stable/ref',
+      githubUrl: 'https://github.com/django/django',
+    },
   },
   {
     slug: 'django-rest-framework',
@@ -97,6 +151,12 @@ export const technologyEntries: TechnologyEntry[] = [
       'Choosing ViewSets versus explicit API views in DRF',
       'Reducing API latency in high-traffic Django REST services',
     ],
+    docsPath: '/docs/django-rest-framework',
+    docsSource: {
+      officialUrl: 'https://www.django-rest-framework.org',
+      apiReferenceUrl: 'https://www.django-rest-framework.org/api-guide/requests/',
+      githubUrl: 'https://github.com/encode/django-rest-framework',
+    },
   },
   {
     slug: 'system-design',
@@ -119,6 +179,10 @@ export const technologyEntries: TechnologyEntry[] = [
       'Choosing between synchronous and asynchronous workflows',
       'The tradeoffs behind monoliths, modular monoliths, and microservices',
     ],
+    docsPath: '/docs/system-design',
+    docsSource: {
+      officialUrl: 'https://github.com/donnemartin/system-design-primer',
+    },
   },
   {
     slug: 'devops',
@@ -141,6 +205,11 @@ export const technologyEntries: TechnologyEntry[] = [
       'Observability basics every application team should know',
       'Safer deployment strategies for production systems',
     ],
+    docsPath: '/docs/devops',
+    docsSource: {
+      officialUrl: 'https://docs.docker.com',
+      apiReferenceUrl: 'https://docs.github.com/en/actions',
+    },
   },
   {
     slug: 'linux',
@@ -163,6 +232,11 @@ export const technologyEntries: TechnologyEntry[] = [
       'Debugging live server problems without panic',
       'Building repeatable shell workflows for everyday engineering',
     ],
+    docsPath: '/docs/linux',
+    docsSource: {
+      officialUrl: 'https://www.kernel.org/doc/html/latest',
+      apiReferenceUrl: 'https://man7.org/linux/man-pages',
+    },
   },
 ];
 

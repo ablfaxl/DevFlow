@@ -46,18 +46,37 @@
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(241, 245, 249, 0.84));
   box-shadow: 0 20px 55px rgba(15, 23, 42, 0.08);
-  text-decoration: none !important;
   color: inherit;
-  transition:
-    transform 160ms ease,
-    border-color 160ms ease,
-    box-shadow 160ms ease;
 }
 
-.card:hover {
-  transform: translateY(-4px);
-  border-color: rgba(15, 118, 110, 0.3);
-  box-shadow: 0 28px 70px rgba(15, 23, 42, 0.12);
+.cardActions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.primaryLink {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--ifm-color-primary);
+  text-decoration: none;
+}
+
+.primaryLink:hover {
+  text-decoration: underline;
+}
+
+.secondaryLink {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ifm-color-emphasis-700);
+  text-decoration: none;
+}
+
+.secondaryLink:hover {
+  color: var(--ifm-color-primary);
+  text-decoration: underline;
 }
 
 .badge {
@@ -77,11 +96,6 @@
   margin-bottom: 1.1rem;
   color: var(--ifm-color-emphasis-700);
   line-height: 1.75;
-}
-
-.card strong {
-  font-size: 0.95rem;
-  color: var(--ifm-color-primary);
 }
 
 [data-theme='dark'] .page {

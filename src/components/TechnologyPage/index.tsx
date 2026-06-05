@@ -10,13 +10,27 @@ type Props = {
 };
 
 export default function TechnologyPage({entry}: Props): ReactNode {
+  const {docsSource} = entry;
+
   return (
     <main className={styles.page}>
       <section className={styles.hero}>
         <div className="container">
-          <p className={styles.kicker}>Technology Focus</p>
+          <p className={styles.kicker}>Technology Documentation</p>
           <Heading as="h1">{entry.title}</Heading>
           <p className={styles.summary}>{entry.summary}</p>
+          <div className={styles.heroActions}>
+            <Link className="button button--primary button--lg" to={entry.docsPath}>
+              Browse {entry.title} Docs
+            </Link>
+            <a
+              className="button button--outline button--lg"
+              href={docsSource.officialUrl}
+              target="_blank"
+              rel="noopener noreferrer">
+              Official Documentation ↗
+            </a>
+          </div>
         </div>
       </section>
 
@@ -34,13 +48,10 @@ export default function TechnologyPage({entry}: Props): ReactNode {
               <p>{entry.slug}.devflow</p>
             </div>
             <pre>
-              <code>{`focus: ${entry.title}
-priority: practical engineering
-coverage:
-  - architecture
-  - performance
-  - maintainability
-  - production lessons`}</code>
+              <code>{`docs: ${entry.docsPath}
+official: ${docsSource.officialUrl}
+${docsSource.apiReferenceUrl ? `api: ${docsSource.apiReferenceUrl}` : ''}
+${docsSource.githubUrl ? `github: ${docsSource.githubUrl}` : ''}`}</code>
             </pre>
           </article>
         </div>
@@ -70,11 +81,30 @@ coverage:
               </div>
             </article>
             <article className={styles.card}>
-              <Heading as="h2">Article Ideas</Heading>
-              <ul className={styles.list}>
-                {entry.articleIdeas.map((idea) => (
-                  <li key={idea}>{idea}</li>
-                ))}
+              <Heading as="h2">Documentation Sources</Heading>
+              <ul className={styles.sourceList}>
+                <li>
+                  <a href={docsSource.officialUrl} target="_blank" rel="noopener noreferrer">
+                    Official Documentation ↗
+                  </a>
+                </li>
+                {docsSource.apiReferenceUrl && (
+                  <li>
+                    <a href={docsSource.apiReferenceUrl} target="_blank" rel="noopener noreferrer">
+                      API Reference ↗
+                    </a>
+                  </li>
+                )}
+                {docsSource.githubUrl && (
+                  <li>
+                    <a href={docsSource.githubUrl} target="_blank" rel="noopener noreferrer">
+                      GitHub Repository ↗
+                    </a>
+                  </li>
+                )}
+                <li>
+                  <Link to={entry.docsPath}>DevFlow {entry.title} Docs</Link>
+                </li>
               </ul>
             </article>
           </div>
@@ -85,18 +115,19 @@ coverage:
         <div className="container">
           <div className={styles.cta}>
             <div>
-              <Heading as="h2">Keep Exploring</Heading>
+              <Heading as="h2">Explore Documentation</Heading>
               <p>
-                Use the technologies hub to jump between stacks, or head to the
-                blog and docs to grow this topic into full tutorials.
+                DevFlow docs mirror the structure of official {entry.title}{' '}
+                documentation. Start with the overview, dive into guides, and
+                follow links to the upstream API reference for full details.
               </p>
             </div>
             <div className={styles.actions}>
-              <Link className="button button--primary button--lg" to="/technologies">
-                All Technologies
+              <Link className="button button--primary button--lg" to={entry.docsPath}>
+                Open Docs
               </Link>
-              <Link className="button button--secondary button--lg" to="/blog">
-                Read Articles
+              <Link className="button button--secondary button--lg" to="/technologies">
+                All Technologies
               </Link>
             </div>
           </div>

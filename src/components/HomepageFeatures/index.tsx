@@ -11,35 +11,35 @@ type FeatureItem = {
 
 const FeatureList: FeatureItem[] = [
   {
-    title: 'Full-Stack Topics That Connect',
+    title: 'Structured Like Official Docs',
     Svg: require('@site/static/img/undraw_docusaurus_mountain.svg').default,
     description: (
       <>
-        From React and Next.js on the frontend to Django, APIs, and system
-        design on the backend, DevFlow focuses on how the pieces fit together
-        in production systems.
+        Each technology section mirrors the structure of its official
+        documentation — Learn guides, API references, and cross-links to
+        upstream sources like react.dev and nextjs.org.
       </>
     ),
   },
   {
-    title: 'Practical Over Theoretical',
+    title: 'Eight Technology Stacks',
     Svg: require('@site/static/img/undraw_docusaurus_tree.svg').default,
     description: (
       <>
-        Every article is written for developers who want implementation detail:
-        performance tuning, maintainable architecture, debugging strategies,
-        and code you can adapt to real projects.
+        React, Next.js, TypeScript, Django, Django REST Framework, System
+        Design, DevOps, and Linux — all organized with sidebars, categories,
+        and searchable content.
       </>
     ),
   },
   {
-    title: 'Built For Scalable Engineering',
+    title: 'Curated + Authoritative',
     Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
     description: (
       <>
-        DevOps, Linux workflows, observability, deployment, and clean code
-        practices are treated as first-class parts of modern software delivery,
-        not afterthoughts.
+        DevFlow adds practical engineering context while linking to the
+        authoritative upstream reference. Start here, dive deep with official
+        docs when you need the full API.
       </>
     ),
   },
@@ -64,10 +64,10 @@ export default function HomepageFeatures(): ReactNode {
     <section className={styles.features}>
       <div className="container">
         <div className={styles.heading}>
-          <Heading as="h2">What You&apos;ll Find On DevFlow</Heading>
+          <Heading as="h2">What DevFlow Documentation Covers</Heading>
           <p>
-            A developer-focused publication for engineers who want sharper code,
-            faster systems, and better architectural decisions.
+            A single hub for technology documentation — organized, searchable,
+            and aligned with official upstream sources.
           </p>
         </div>
         <div className="row">

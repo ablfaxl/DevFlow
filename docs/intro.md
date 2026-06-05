@@ -2,48 +2,41 @@
 sidebar_position: 1
 ---
 
-# DevFlow Intro
+# DevFlow Documentation
 
-DevFlow is a modern software development publication focused on practical,
-production-minded engineering.
+DevFlow is a comprehensive technology documentation hub. Each section mirrors the structure of official upstream docs while adding practical engineering context, curated guides, and cross-links between related stacks.
 
-## What DevFlow Covers
+## Browse by Technology
 
-- React and Next.js patterns for fast, maintainable frontend systems
-- TypeScript workflows that improve confidence without slowing teams down
-- Django and backend architecture for real-world full-stack products
-- System design, DevOps, and Linux practices for scalable delivery
+| Technology | Docs | Official Source |
+|------------|------|-----------------|
+| [React](/docs/react) | Components, hooks, state, API reference | [react.dev](https://react.dev) |
+| [Next.js](/docs/nextjs) | App Router, rendering, data fetching | [nextjs.org/docs](https://nextjs.org/docs) |
+| [TypeScript](/docs/typescript) | Types, generics, tooling | [typescriptlang.org](https://www.typescriptlang.org/docs) |
+| [Django](/docs/django) | Models, views, ORM, deployment | [docs.djangoproject.com](https://docs.djangoproject.com) |
+| [Django REST Framework](/docs/django-rest-framework) | Serializers, views, auth, APIs | [django-rest-framework.org](https://www.django-rest-framework.org) |
+| [System Design](/docs/system-design) | Scalability, reliability, tradeoffs | Community references |
+| [DevOps](/docs/devops) | CI/CD, containers, observability | [docs.docker.com](https://docs.docker.com) |
+| [Linux](/docs/linux) | Shell, processes, networking, ops | [man7.org](https://man7.org/linux/man-pages) |
 
-## Editorial Focus
+## How DevFlow Docs Are Organized
 
-The goal is simple: publish tutorials and engineering notes that help
-developers move from "it works" to "it scales, stays maintainable, and is easy
-to reason about."
+Each technology section follows this pattern:
 
-That means DevFlow emphasizes:
+1. **Overview** — what the stack is and when to use it
+2. **Guides** — structured topics aligned with official documentation
+3. **API Reference** — curated summaries with links to upstream API docs
+4. **Cross-links** — related technologies (e.g. React ↔ Next.js ↔ TypeScript)
 
-- Clean code and readable architecture
-- Performance optimization with measurable tradeoffs
-- Practical deployment and infrastructure lessons
-- Insights grounded in real implementation details
+:::tip Official sources
+DevFlow docs are curated guides that mirror official documentation structure. For the authoritative, always-up-to-date reference, follow the **Official Documentation** links on each page.
+:::
 
-## Who It Is For
-
-DevFlow is for developers who enjoy building across the stack and want useful,
-concise explanations they can apply immediately.
-
-## Start Reading
-
-- Browse the [blog](/blog) for articles and tutorials
-- Use the docs section for evergreen engineering guides
-- Extend the site with your own categories, author profiles, and long-form
-  deep dives
-
-## Local Development
+## Quick Start
 
 ```bash
 npm install
 npm run start
 ```
 
-The site will be available at `http://localhost:3000`.
+The site runs at `http://localhost:3000`. Browse docs from the sidebar or visit the [Technologies hub](/technologies).
