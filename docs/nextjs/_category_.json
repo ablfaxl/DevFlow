@@ -1,0 +1,9 @@
+{
+  "label": "Next.js",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "title": "Next.js Documentation",
+    "description": "Production React framework — structured to mirror nextjs.org/docs."
+  }
+}

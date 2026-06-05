@@ -1,0 +1,9 @@
+{
+  "label": "React",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "title": "React Documentation",
+    "description": "Component-driven UI engineering — structured to mirror react.dev."
+  }
+}

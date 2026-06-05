@@ -1,0 +1,9 @@
+{
+  "label": "TypeScript",
+  "position": 4,
+  "link": {
+    "type": "generated-index",
+    "title": "TypeScript Documentation",
+    "description": "Static typing for JavaScript — mirrors typescriptlang.org/docs."
+  }
+}

@@ -25,6 +25,13 @@
   color: var(--ifm-color-emphasis-700);
 }
 
+.heroActions {
+  display: flex;
+  gap: 0.9rem;
+  flex-wrap: wrap;
+  margin-top: 1.5rem;
+}
+
 .section {
   padding: 1.5rem 0 4rem;
 }
@@ -112,6 +119,16 @@
   margin: 0;
   padding-left: 1.25rem;
   line-height: 1.85;
+}
+
+.sourceList {
+  margin: 0;
+  padding-left: 1.25rem;
+  line-height: 2;
+}
+
+.sourceList a {
+  font-weight: 600;
 }
 
 .tags {

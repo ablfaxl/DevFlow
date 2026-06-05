@@ -10,16 +10,16 @@ export default function TechnologiesPage(): ReactNode {
   return (
     <Layout
       title="Technologies"
-      description="Browse the main technologies covered on DevFlow.">
+      description="Browse comprehensive documentation for every technology covered on DevFlow.">
       <main className={styles.page}>
         <section className={styles.hero}>
           <div className="container">
             <p className={styles.kicker}>Technology Hub</p>
-            <Heading as="h1">Explore the stacks behind DevFlow.</Heading>
+            <Heading as="h1">Documentation for every stack.</Heading>
             <p className={styles.lead}>
-              Each page gives a concise view of why the technology matters, what
-              topics belong under it, and the kinds of practical articles the
-              site can publish around that stack.
+              Each technology has structured docs that mirror official
+              documentation — with curated guides, API references, and links to
+              upstream sources.
             </p>
           </div>
         </section>
@@ -27,15 +27,26 @@ export default function TechnologiesPage(): ReactNode {
         <section className={styles.section}>
           <div className={styles.grid}>
             {technologyEntries.map((entry) => (
-              <Link
-                key={entry.slug}
-                className={styles.card}
-                to={`/technologies/${entry.slug}`}>
-                <span className={styles.badge}>Technology</span>
+              <article key={entry.slug} className={styles.card}>
+                <span className={styles.badge}>Documentation</span>
                 <Heading as="h2">{entry.title}</Heading>
                 <p>{entry.summary}</p>
-                <strong>Open page</strong>
-              </Link>
+                <div className={styles.cardActions}>
+                  <Link className={styles.primaryLink} to={entry.docsPath}>
+                    Browse Docs
+                  </Link>
+                  <Link className={styles.secondaryLink} to={`/technologies/${entry.slug}`}>
+                    Overview
+                  </Link>
+                  <a
+                    className={styles.secondaryLink}
+                    href={entry.docsSource.officialUrl}
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Official ↗
+                  </a>
+                </div>
+              </article>
             ))}
           </div>
         </section>
